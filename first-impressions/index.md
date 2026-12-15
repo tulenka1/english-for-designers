@@ -7,3 +7,6 @@
 
 ## Handshake
 Hi, I'm Lenka and I TURN IDEAS INTO STORIES AND BRING BRANDS TO LIFE.
+ 
+* [About Me](about.md)
+* [Process & Revisions](process.md)
