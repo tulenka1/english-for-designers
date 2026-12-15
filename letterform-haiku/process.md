@@ -12,7 +12,5 @@ I wanted the haiku to reflect both the physical materials (white cotton and oran
 > Shapes hide words inside a maze—  
 > Look close, they appear.
 
-* **Revision note:** My earlier draft focused on accidental mirror lines, so I rewrote the poem to better capture the intentional puzzle-like nature of the hand-drawn textile mosaic and the slow process of decoding the hidden letters.
-
 ---
 * [← The finished Letterform and Haiku](index.md)
