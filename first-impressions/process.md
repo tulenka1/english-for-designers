@@ -1,7 +1,7 @@
 # Process & Revisions
 
 ## Presentation
-* [View my First Impressions Presentation (PDF)](AJ_prezentace.pdf)
+* [View my First Impressions Presentation (PDF)](../AJ_prezentace.pdf)
 
 ## Handshake Notes & Key Revisions
 When refining my introduction ("handshake") and About page, I focused on making the text sound personal and passing the "mom test"—meaning my claim should be clear even to someone outside the design field.
