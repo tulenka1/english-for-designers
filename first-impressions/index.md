@@ -8,6 +8,7 @@
 
 ## Handshake
 Hi, I’m Lenka—a mountain-loving graphic and motion designer. I dig into complex ideas, find their core story, and bring brands to life through clear visuals and movement.
- 
+
+## Read more
 * [About Me](about.md)
 * [Process & Revisions](process.md)
