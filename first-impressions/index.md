@@ -1,12 +1,13 @@
-# First Impressions
+# Lenka Tůmová
 
 ## Business Card
 * **Name:** Lenka Tůmová
-* **Role:** Graphic & Motion Designer
+* **What I do:** Graphic & Motion Designer
+* **Tagline:** I turn ideas into stories and bring brands to life.
 * **Contact:** ltumova.t@gmail.com
 
 ## Handshake
-Hi, I'm Lenka and I TURN IDEAS INTO STORIES AND BRING BRANDS TO LIFE.
+Hi, I’m Lenka—a mountain-loving graphic and motion designer. I dig into complex ideas, find their core story, and bring brands to life through clear visuals and movement.
  
 * [About Me](about.md)
 * [Process & Revisions](process.md)
