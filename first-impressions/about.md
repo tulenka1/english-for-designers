@@ -12,9 +12,6 @@ You’ll find me hiking in the mountains with a heavy backpack, climbing, or out
 
 ## My Approach
 I believe good design starts with curiosity and structure. Before jumping into animation or final visuals, I enjoy breaking big concepts down into clear narratives, sketches, and storyboards. Outside the studio, you can usually find me climbing rocks, spending time in the mountains, or leading a local Scout group—experiences that constantly remind me how important teamwork, patience, and seeing things from a different perspective are.
-
-## Presentation
-* [View my First Impressions Presentation (PDF)](../AJ_prezentace.pdf)
   
 ---
 [← Back to Business Card & Handshake](index.md)
