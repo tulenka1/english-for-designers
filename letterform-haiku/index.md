@@ -1,6 +1,6 @@
 # Letterform & Haiku
 
-<img src="letterform.jpeg" alt="Hand-drawn orange textile marker mosaic on a white t-shirt hiding organic letterforms and words" width="200">
+<img src="letterform.jpeg" alt="Hand-drawn orange textile marker mosaic on a white t-shirt hiding organic letterforms and words" width="200">  
 
 Orange ink on white,  
 Shapes hide words inside a maze—  
